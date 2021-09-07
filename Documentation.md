@@ -1,7 +1,7 @@
 # Documentation
 ## Make a class receive broadcasts:
 ```java
-import com.scool.broadcaster.BroadcastReceiver;
+import com.scool.broadcasting.BroadcastReceiver;
 
 public class Receiver implements BroadcastReceiver {
   @Override
